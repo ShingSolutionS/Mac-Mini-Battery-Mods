@@ -9,9 +9,9 @@ Open-source hardware files, wiring references, Bill of Materials (BOM), ESP32-S3
 ## 📺 Build Videos
 
 * **Build 1 — Battery-Powered Touchscreen M6 Mac mini (Internal Stock-Case Mod + Wireless BLE Telemetry):**  
-  👉 [Watch on YouTube](https://youtu.be) *(Replace with your M6 video link once live)*
+  [![Watch M6 Mac mini Video](https://youtu.be/GiIQ7bV17IE)](https://youtu.be/GiIQ7bV17IE)
 * **Build 2 — Future-Proof Handheld Mac Mini Cyberdeck (Modular Cartridge + Wired USB Telemetry + Joy-Con Rails):**  
-  👉 [Watch on YouTube](https://youtu.be/NgJWuodh8H4?si=6wr1ccEiUCeu8s_M)
+ [![Watch M6 Mac mini Video](https://youtu.be/NgJWuodh8H4)](https://youtu.be/NgJWuodh8H4)
 
 ---
 
@@ -31,8 +31,7 @@ Mac-Mini-Battery-Mods/
 │   └── cad/                     # 3D-printable rear USB-C & switch bracket (.step / .stl)
 └── Mac-mini-Cyberdeck/
     ├── firmware/                # ESP32-S3 USB serial telemetry Arduino sketch (.ino)
-    ├── macos-app/               # macOS Swift menu bar USB battery monitor (Xcode project)
-    └── cad/                     # Cyberdeck enclosure & cartridge STL/STEP files
+    └──  macos-app/               # macOS Swift menu bar USB battery monitor (Xcode project)
 ```
 
 ---
@@ -40,23 +39,17 @@ Mac-Mini-Battery-Mods/
 ## 🖼️ Hardware & Wiring References
 
 ### Battery Telemetry — Physical Wiring Reference
-![Battery Telemetry Physical Wiring Reference](assets/common/physical_wiring_reference.jpg)
-
-### UPS Module — Stock vs. Modded Comparison
-![UPS Stock vs Modded Comparison](assets/common/ups_stock_vs_modded.jpg)
+![Battery Telemetry Physical Wiring Reference](assets/common/Bettery_Telemetry_Wiring_Layout.png)
 
 ### UPS Module — Fixed Resistor Values (Trigger & Cutoff Thresholds)
-![UPS Fixed Resistor Values](assets/common/ups_fixed_resistors_values.jpg)
+![UPS Fixed Resistor Values](assets/common/ups_fixed_resistors_values.png)
 
 ### M6 Mac mini Internal Mod — Protoboard Assembly
 1. **Component Placement (Before Soldering):**
-![Protoboard Component Placement](assets/power-mod/protoboard_1_before_soldering.jpg)
+![Protoboard Component Placement](assets/power-mod/protoboard_before_soldering.PNG)
 
 2. **Completed Protoboard (Front):**
-![Protoboard Completed Front](assets/power-mod/protoboard_2_completed_front.jpg)
-
-3. **Completed Protoboard (Back / Solder Traces):**
-![Protoboard Completed Back](assets/power-mod/protoboard_3_completed_back.jpg)
+![Protoboard Completed Front](assets/power-mod/protoboard_completed_front.jpg)
 
 ---
 

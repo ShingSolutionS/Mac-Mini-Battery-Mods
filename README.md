@@ -11,7 +11,7 @@ Open-source hardware files, wiring references, Bill of Materials (BOM), ESP32-S3
 * **Build 1 — Battery-Powered Touchscreen M6 Mac mini (Internal Stock-Case Mod + Wireless BLE Telemetry):**  
   👉 [Watch on YouTube](https://youtu.be) *(Replace with your M6 video link once live)*
 * **Build 2 — Future-Proof Handheld Mac Mini Cyberdeck (Modular Cartridge + Wired USB Telemetry + Joy-Con Rails):**  
-  👉 [Watch on YouTube](https://youtu.be)
+  👉 [Watch on YouTube](https://youtu.be/NgJWuodh8H4?si=6wr1ccEiUCeu8s_M)
 
 ---
 

@@ -64,9 +64,7 @@ Mac-Mini-Battery-Mods/
 | **Temperature Sensors (x2)** | NTC Thermistor (3950, 50kΩ) + 50kΩ series resistors | [AliExpress](https://www.aliexpress.com/item/1005003778443066.html) |
 | **UPS Module** | 1A, 16.8V (4S) UPS Board *(shaved height)* | [AliExpress](https://www.aliexpress.com/item/1005008318555663.html) |
 | **USB-C PD Trigger** | USB Decoy Board (`PDT006-20V`, 20V fixed request) | [AliExpress](https://www.aliexpress.com/item/1005010592109677.html) |
-| **USB-C Charging Port** | USB-C Female Connector (6-Pin) | [AliExpress](https://www.aliexpress.com/item/1005012109878776.html) |
 | **Main Power Switch** | High-Current Slide Switch | [AliExpress](https://www.aliexpress.com/item/4000699849055.html) |
-| **USB-C Male Plug** | USB-C Male Connector (PD 100W) | [AliExpress](https://www.aliexpress.com/item/1005011810704355.html) |
 | **Capacitor** | Solid Electrolytic Capacitor | [AliExpress](https://www.aliexpress.com/item/1005009050155214.html) |
 | **Heatsink & Thermal Pad** | No-Pin SIL Heatsink (35mm) + Thermal Pad | [Heatsink](https://www.aliexpress.com/item/1005012923743917.html) / [Pad](https://www.aliexpress.com/item/1005001726473691.html) |
 
@@ -82,7 +80,6 @@ Mac-Mini-Battery-Mods/
 | **13A Buck Converter** | Aluminum-backed step-down converter *(modded to 12.6V output)* | *(Updating link)* |
 | **USB-C Power + Data Splitter** | Keeps iPad Pro from drawing power from the Mac mini | *(Updating link)* |
 | **External Display & Mount** | 11-inch M2 iPad Pro + Electric Suction MagSafe Mount | *(Updating link)* |
-| **Keyboard** | Split Mechanical Keyboard | *(Updating link)* |
 
 ---
 
@@ -92,6 +89,8 @@ Mac-Mini-Battery-Mods/
 | :--- | :--- | :--- |
 | **18650 Li-ion Cells (x4)** | High-drain 18650 cells (4S configuration, ~36Wh) | *(Standard 18650 cells)* |
 | **Cell Protection BMS** | 1S BMS (10A) per cell / pair *(blocks 3.4mA UPS parasitic drain)* | [AliExpress](https://www.aliexpress.com/item/1005003093782029.html) |
+| **USB-C Male Plug** | USB-C Male Connector (PD 100W) | [AliExpress](https://www.aliexpress.com/item/1005011810704355.html) |
+| **USB-C Charging Port** | USB-C Female Connector (6-Pin) | [AliExpress](https://www.aliexpress.com/item/1005012109878776.html) |
 | **Display** | 7-inch 120Hz IPS Touchscreen (Narrow side) | [AliExpress](https://www.aliexpress.com/item/1005012854006778.html) |
 | **Keyboard** | K809 Backlit QWERTY Keyboard with Touchpad *(modded to USB bus-powered)* | [Amazon](https://www.amazon.com/K809-Keyboard-Touchpad-High-End-Aluminum/dp/B0H5QF72CZ/) |
 | **Joy-Con Rails & PCB** | Official Nintendo Switch Joy-Con Charging Stand / Grip PCB | [Nintendo Store](https://www.nintendo.com/us/store/products/nintendo-switch-joy-con-charging-stand-two-way-120830/) |

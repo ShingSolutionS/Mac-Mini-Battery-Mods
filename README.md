@@ -9,7 +9,7 @@ Open-source hardware files, wiring references, Bill of Materials (BOM), ESP32-S3
 ## 📺 Build Videos
 
 * **Build 1 — Battery-Powered Touchscreen M6 Mac mini (Internal Stock-Case Mod + Wireless BLE Telemetry):**  
-  [![Watch M6 Mac mini Video](https://youtube.com)](https://youtu.be/GiIQ7bV17IE)
+  [![Watch M6 Mac mini Video](https://i.ytimg.com/vi/GiIQ7bV17IE/maxresdefault.jpg)](https://youtu.be/GiIQ7bV17IE)
 * **Build 2 — Future-Proof Handheld Mac Mini Cyberdeck (Modular Cartridge + Wired USB Telemetry + Joy-Con Rails):**  
 [![I Built a Future-Proof Handheld Mac Mini Cyberdeck](https://i.ytimg.com/vi/NgJWuodh8H4/maxresdefault.jpg)](https://youtu.be/NgJWuodh8H4)
 
@@ -59,16 +59,16 @@ Mac-Mini-Battery-Mods/
 
 | Component | Key Specs / Notes | Link |
 | :--- | :--- | :--- |
-| **Microcontroller** | Seeed Studio XIAO ESP32-S3 | [AliExpress](https://aliexpress.com) |
-| **Wattmeter / Fuel Gauge** | DFRobot INA219 Current & Voltage Sensor | [AliExpress](https://aliexpress.com) |
-| **Temperature Sensors (x2)** | NTC Thermistor (3950, 50kΩ) + 50kΩ series resistors | [AliExpress](https://aliexpress.com) |
-| **UPS Module** | 1A, 16.8V (4S) UPS Board *(modified for high-current load & shaved height)* | [AliExpress](https://aliexpress.com) |
-| **USB-C PD Trigger** | USB Decoy Board (`PDT006-20V`, 20V fixed request) | [AliExpress](https://aliexpress.com) |
-| **USB-C Charging Port** | USB-C Female Connector (6-Pin) | [AliExpress](https://aliexpress.com) |
-| **Main Power Switch** | High-Current Slide Switch | [AliExpress](https://aliexpress.com) |
-| **USB-C Male Plug** | USB-C Male Connector (PD 100W) | [AliExpress](https://aliexpress.com) |
-| **Decoupling Capacitor** | Solid Electrolytic Capacitor | [AliExpress](https://aliexpress.com) |
-| **Heatsink & Thermal Pad** | No-Pin SIL Heatsink (35mm) + Thermal Pad | [Heatsink](https://aliexpress.com) / [Pad](https://aliexpress.com) |
+| **Microcontroller** | Seeed Studio XIAO ESP32-S3 | [Seed Studio](https://www.seeedstudio.com/XIAO-ESP32S3-p-5627.html?srsltid=AY6E9638tvfov_A-4Q8Kyv1QwtnoPtOywabiJf_fMEAa-mMrZvxaxwf-) |
+| **Wattmeter / Fuel Gauge** | DFRobot INA219 Current & Voltage Sensor | [DFRobot](https://www.dfrobot.com/product-1827.html?srsltid=AY6E960et5tpoT2r5nvh00mmKG5y7S42t7Wj2_wqfaHFYrFtBuOR3gSc) |
+| **Temperature Sensors (x2)** | NTC Thermistor (3950, 50kΩ) + 50kΩ series resistors | [AliExpress](https://www.aliexpress.com/item/1005003778443066.html) |
+| **UPS Module** | 1A, 16.8V (4S) UPS Board *(shaved height)* | [AliExpress](https://www.aliexpress.com/item/1005008318555663.html) |
+| **USB-C PD Trigger** | USB Decoy Board (`PDT006-20V`, 20V fixed request) | [AliExpress](https://www.aliexpress.com/item/1005010592109677.html) |
+| **USB-C Charging Port** | USB-C Female Connector (6-Pin) | [AliExpress](https://www.aliexpress.com/item/1005012109878776.html) |
+| **Main Power Switch** | High-Current Slide Switch | [AliExpress](https://www.aliexpress.com/item/4000699849055.html) |
+| **USB-C Male Plug** | USB-C Male Connector (PD 100W) | [AliExpress](https://www.aliexpress.com/item/1005011810704355.html) |
+| **Capacitor** | Solid Electrolytic Capacitor | [AliExpress](https://www.aliexpress.com/item/1005009050155214.html) |
+| **Heatsink & Thermal Pad** | No-Pin SIL Heatsink (35mm) + Thermal Pad | [Heatsink](https://www.aliexpress.com/item/1005012923743917.html) / [Pad](https://www.aliexpress.com/item/1005001726473691.html) |
 
 ---
 
@@ -91,14 +91,14 @@ Mac-Mini-Battery-Mods/
 | Component | Key Specs / Notes | Link |
 | :--- | :--- | :--- |
 | **18650 Li-ion Cells (x4)** | High-drain 18650 cells (4S configuration, ~36Wh) | *(Standard 18650 cells)* |
-| **Cell Protection BMS** | 1S BMS (10A) per cell / pair *(blocks 3.4mA UPS parasitic drain)* | [AliExpress](https://aliexpress.com) |
-| **Display** | 7-inch 120Hz IPS Touchscreen (Narrow side) | [AliExpress](https://aliexpress.com) |
-| **Keyboard** | K809 Backlit QWERTY Keyboard with Touchpad *(modded to USB bus-powered)* | [Amazon](https://amazon.com) |
-| **Joy-Con Rails & PCB** | Official Nintendo Switch Joy-Con Charging Stand / Grip PCB | [Nintendo Store](https://nintendo.com) |
-| **Joy-Con Ribbon Extension** | 15-pin FPC Extension Board + 11-pin FPC Connector + 150mm 11-pin FW Cable | [Board](https://aliexpress.com) / [Conn](https://aliexpress.com) / [Cable](https://aliexpress.com) |
-| **Internal USB Hub** | USB 1-to-2 Splitters (x2 stacked into 1-to-3 hub) + Hub Cables/Connectors | [Splitter](https://aliexpress.com) / [Cables](https://aliexpress.com) |
-| **Internal FPC & Extension Cables** | USB-C Extension Cable (`T2B-T4A`, 15cm) + 3.5mm Audio Cable | [USB-C](https://aliexpress.com) / [Audio](https://aliexpress.com) |
-| **Custom Flat USB Cables** | USB 3.2 FPC Cable + USB FPC Power Cable | [USB 3.2](https://cssbuy.com) / [Power](https://cssbuy.com) |
+| **Cell Protection BMS** | 1S BMS (10A) per cell / pair *(blocks 3.4mA UPS parasitic drain)* | [AliExpress](https://www.aliexpress.com/item/1005003093782029.html) |
+| **Display** | 7-inch 120Hz IPS Touchscreen (Narrow side) | [AliExpress](https://www.aliexpress.com/item/1005012854006778.html) |
+| **Keyboard** | K809 Backlit QWERTY Keyboard with Touchpad *(modded to USB bus-powered)* | [Amazon](https://www.amazon.com/K809-Keyboard-Touchpad-High-End-Aluminum/dp/B0H5QF72CZ/) |
+| **Joy-Con Rails & PCB** | Official Nintendo Switch Joy-Con Charging Stand / Grip PCB | [Nintendo Store](https://www.nintendo.com/us/store/products/nintendo-switch-joy-con-charging-stand-two-way-120830/) |
+| **Joy-Con Ribbon Extension** | 15-pin FPC Extension Board + 11-pin FPC Connector + 150mm 11-pin FW Cable | [Board](https://www.aliexpress.com/item/1005009209981833.html) / [Conn](https://www.aliexpress.com/item/1005005912461830.html) / [Cable]([https://aliexpress.com](https://www.aliexpress.com/item/1005005879325403.html)) |
+| **Internal USB Hub** | USB 1-to-2 Splitters (x2 stacked into 1-to-3 hub) + Hub Cables/Connectors | [Splitter](https://www.aliexpress.com/item/1005006792470290.html) / [Cables](https://www.aliexpress.com/item/1005009301817400.html) |
+| **Internal FPC & Extension Cables** | USB-C Extension Cable (`T2B-T4A`, 15cm) + 3.5mm Audio Cable | [USB-C](https://www.aliexpress.com/item/1005005642382549.html) / [Audio](https://www.aliexpress.com/item/3256812623945338.html) |
+| **Custom Flat USB Cables** | USB 3.2 FPC Cable + USB FPC Power Cable | [USB 3.2](https://www.cssbuy.com/shop/goodsDetail?type=taobao&id=746605457333&t=1791286795483) / [Power](https://www.cssbuy.com/shop/goodsDetail?type=taobao&id=809252136961&t=1791286984750) |
 
 ---
 

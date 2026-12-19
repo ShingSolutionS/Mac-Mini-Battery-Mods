@@ -77,7 +77,7 @@ Mac-Mini-Battery-Mods/
 | :--- | :--- | :--- |
 | **ProtoBoard** | Flexible Single Sided ProtoBoard (18x30cm) | [DFRobot](https://www.dfrobot.com/product-1754.html)  |
 | **LiPo Battery Cells (x4)** | 1,000mAh 3.7V LiPo Pouch Cells (wired in 4S, 14.8V nominal) | *(Updating link)* |
-| **4S BMS Protection Board** | 4S Li-ion/LiPo BMS (prevents UPS parasitic standby drain) | *(Updating link)* |
+| **4S BMS Protection Board** | 4S Li-ion/LiPo BMS (HX-4S-A01) | [AliExpress](https://www.aliexpress.us/item/3256802176925628.html) |
 | **13A Buck Converter** | Aluminum-backed step-down converter *(modded to 12.6V output)* | [CSSBUY](https://www.cssbuy.com/shop/goodsDetail?type=taobao&id=nF6qEaTUrSEIx_VMX-RbJVbL1jRG54AFoqsHSzBH-O-gqJZQeHmq9OLbr114OsLtaosolDMHJAE&t=1797694487011) |
 | **USB-C Power + Data Splitter** | Keeps iPad Pro from drawing power from the Mac mini | *(Updating link)* |
 | **External Display & Mount** | 11-inch M2 iPad Pro + Electric Suction MagSafe Mount | *(Updating link)* |

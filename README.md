@@ -80,7 +80,7 @@ Mac-Mini-Battery-Mods/
 | **4S BMS Protection Board** | 4S Li-ion/LiPo BMS (HX-4S-A01) | [AliExpress](https://www.aliexpress.us/item/3256802176925628.html) |
 | **13A Buck Converter** | Black 30V Model 13A Aluminum Substrate 12V *(modded to 12.6V output)* | [CSSBUY](https://www.cssbuy.com/shop/goodsDetail?type=taobao&id=nF6qEaTUrSEIx_VMX-RbJVbL1jRG54AFoqsHSzBH-O-gqJZQeHmq9OLbr114OsLtaosolDMHJAE&t=1797694487011) |
 | **USB-C Power + Data Splitter** | Keeps iPad Pro from drawing power from the Mac mini | *(Updating link)* |
-| **External Display & Mount** | 11-inch M2 iPad Pro + Electric Suction MagSafe Mount | *(Updating link)* |
+| **iPad Mount** | Electric Suction MagSafe Mount | *(Updating link)* |
 
 ---
 

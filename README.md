@@ -46,10 +46,10 @@ Mac-Mini-Battery-Mods/
 
 ### M6 Mac mini Internal Mod — Protoboard Assembly
 1. **Component Placement (Before Soldering):**
-![Protoboard Component Placement](assets/power-mod/protoboard_before_soldering.PNG)
+![Protoboard Component Placement](assets/power-mod/protoboard_before_soldering.png)
 
 2. **Completed Protoboard (Front):**
-![Protoboard Completed Front](assets/power-mod/protoboard_completed_front.jpg)
+![Protoboard Completed Front](assets/power-mod/protoboard_completed_front.png)
 
 ---
 

@@ -31,7 +31,7 @@ Mac-Mini-Battery-Mods/
 │   └── cad/                     # 3D-printable rear USB-C & switch bracket (.step / .stl)
 └── Mac-mini-Cyberdeck/
     ├── firmware/                # ESP32-S3 USB serial telemetry Arduino sketch (.ino)
-    └──  macos-app/               # macOS Swift menu bar USB battery monitor (Xcode project)
+    └──  macos-app/              # macOS Swift menu bar USB battery monitor (Xcode project)
 ```
 
 ---

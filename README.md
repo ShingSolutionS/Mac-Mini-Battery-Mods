@@ -112,7 +112,11 @@ Mac-Mini-Battery-Mods/
 
 ### 2. macOS Menu Bar App (`macos-app/`)
 1. Open the `.xcodeproj` file in **Xcode** on macOS.
-2. Under **Signing & Capabilities**, select your Apple ID / **Sign to Run Locally**, then press **`Cmd + R`** to build and run.
+2. Under **Signing & Capabilities**, select your Apple ID / **Sign to Run Locally**.
+3. In the top menu bar, click **Product -> Archive** to build the release archive.
+4. In the Organizer window that opens, click **Distribute App -> Custom -> Copy App** (or **Built Products**), export the `.app` bundle, and move it into your **Applications** folder.
+5. Open **System Settings -> General -> Login Items & Extensions**, click **`+`** under **Open at Login**, and select the exported `.app` so the battery monitor starts automatically every time your Mac boots.
+
 
 ---
 

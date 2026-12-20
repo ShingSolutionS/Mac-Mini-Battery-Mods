@@ -84,7 +84,8 @@ Mac-Mini-Battery-Mods/
 | **Tin-Plated Copper Standoffs (M2)** | 1× `M2×6.5×3.5 mm` + 3× `M2×5×3.5 mm` (UPS), **2× `M2×6.5×3.5 mm` + 2× `M2×5×3.5 mm` stacked together** (12.6V logic board terminal bridge), 5× `M2×5×3.0 mm` (4× protoboard, 1× INA219) | Search `tin plated copper PCB standoff M2` |
 | **Tin-Plated Copper Standoffs (M1.4)** | 3× `M1.4×2.5×3.0 mm` (UPS 5V & INA219 wire joints), 4× `M1.4×3.5×3.0 mm` (reversed on buck converter pads for wire joints) | Search `tin plated copper PCB standoff M1.4` |
 | **M2 × 4 mm Pan-Head Screws** | 11× minimum — secures all M2 threaded terminals | Standard hardware / electronics store |
-| **Φ2.2 mm Copper Solder Lugs** | 36× minimum — 0.3 mm thick rings stacked 4× per M2 terminal for high current | Search `M2.2 copper solder lug ring` |
+| **M1.4 × ~2 mm Screw** | 1× (trimmed down from an `M1.4 × 3.5 mm` screw) — secures the solder lug on the ESP32 5V standoff | Trim `M1.4 × 3.5 mm` screw to ~2 mm |
+| **Φ2.2 mm Copper Solder Lugs** | 37× minimum — 0.3 mm thick rings stacked 4× per M2 terminal (36×) + 1× on the reversed ESP32 5V M1.4 terminal | Search `M2.2 copper solder lug ring` |
 | **0805 SMD Resistor (8.66 kΩ, ±1%)** | 1× — sets buck converter output to 12.6V | DigiKey / Mouser / LCSC (`0805 8.66k 1%`) |
 
 ---

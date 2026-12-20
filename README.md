@@ -81,6 +81,7 @@ Mac-Mini-Battery-Mods/
 | **13A Buck Converter** | Black 30V Model 13A Aluminum Substrate 12V *(modded to 12.6V output)* | [CSSBUY](https://www.cssbuy.com/shop/goodsDetail?type=taobao&id=nF6qEaTUrSEIx_VMX-RbJVbL1jRG54AFoqsHSzBH-O-gqJZQeHmq9OLbr114OsLtaosolDMHJAE&t=1797694487011) |
 | **USB-C Power + Data Splitter** | Keeps iPad Pro from drawing power from the Mac mini | *(Updating link)* |
 | **iPad Mount** | Electric Suction MagSafe Mount | *(Updating link)* | 
+| **1.0 mm Solid-Core Copper Wire (18 AWG)** | Doubled up (2× wires in parallel) for every wired power connection between the UPS, buck converter and INA219 | Standard electronics / hardware store (`1.0 mm` / `18 AWG` solid core) |
 | **Tin-Plated Copper Standoffs (M2)** | 1× `M2×6.5×3.5 mm` + 3× `M2×5×3.5 mm` (UPS), **2× `M2×6.5×3.5 mm` + 2× `M2×5×3.5 mm` stacked together** (12.6V logic board terminal bridge), 5× `M2×5×3.0 mm` (4× protoboard, 1× INA219) | Search `tin plated copper PCB standoff M2` |
 | **Tin-Plated Copper Standoffs (M1.4)** | 3× `M1.4×2.5×3.0 mm` (UPS 5V & INA219 wire joints), 4× `M1.4×3.5×3.0 mm` (reversed on buck converter pads for wire joints) | Search `tin plated copper PCB standoff M1.4` |
 | **M2 × 4 mm Pan-Head Screws** | 11× minimum — secures all M2 threaded terminals | Standard hardware / electronics store |
